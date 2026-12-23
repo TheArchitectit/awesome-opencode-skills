@@ -67,12 +67,14 @@ OpenCode Skills are customizable workflows that teach OpenCode how to perform sp
 - [Test Fixing](./test-fixing/) - Run tests and systematically fix all failing tests using smart error grouping. 📄 **Standard**
 - [Using Git Worktrees](./using-git-worktrees/) - Create isolated git worktrees for feature work with smart directory selection and safety verification. 📄 **Standard**
 - [Webapp Testing](./webapp-testing/) - Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots. 📄 **Standard**
-- [Alibaba Java Coding Guidelines (EN)](./alibaba-java-coding-guidelines-en/) - Enforce the official English Alibaba Java Coding Guidelines (181 rules) for Java code-time self-checks and standards-aligned reviews, with the full English manual and a tickable review checklist. 📄 **Standard**
+- [Alibaba Java Coding Guidelines](./alibaba-java-coding-guidelines/) - Enforces the Alibaba Java Development Manual (Huangshan v1.7.1) for Java coding self-checks and standards-aligned reviews, with a full manual and per-chapter review checklist. 📄 **Standard**
 - [Alibaba Java Coding Guidelines (EN)](./alibaba-java-coding-guidelines-en/) - Enforce the official English Alibaba Java Coding Guidelines (181 rules) for Java code-time self-checks and standards-aligned reviews, with the full English manual and a tickable review checklist. 📄 **Standard**
 
 ### Data & Analysis
 
 - [Developer Growth Analysis](./developer-growth-analysis/) - Analyzes your recent OpenCode chat history to identify coding patterns, development gaps, and areas for improvement, curates learning resources from HackerNews, and sends personalized growth reports. 📖 **Comprehensive**
+
+- [Government Tenders and Grants](./gov-tenders-and-grants/) - Looks up official US federal contracts and grants, UK and EU tenders, and Legistar city council meetings through Public Records Apify Actors, using the user's own Apify account. 📖 **Comprehensive**
 
 ### Business & Marketing
 
@@ -601,5 +603,5 @@ Help keep this project going — use a referral link below and both of us get cr
 
 | Service | Your Bonus | Details | Referral Code |
 | --------- | ----------- | --------- | --------------- |
-| [**Neuralwatt**](https://portal.neuralwatt.com/auth/register?ref=NW-ROGER-ET3Y) | $10 in credits | Spend $10+ → you get $10, we get $20 | `NW-ROGER-ET3Y` |
+| [**Neuralwatt**](https://portal.neuralwatt.com/auth/register?ref=NW-ROGER-ET3Y) | $5 in credits | Refer a friend — when they use $25 in compute, you both earn $5 in credits | `NW-ROGER-ET3Y` |
 | [**Synthetic**](https://synthetic.new/?referral=UAWqkKQQLFkzMkY) | $10 in credits | Subscribe → both get $10 credit | `UAWqkKQQLFkzMkY` |
