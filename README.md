@@ -76,6 +76,8 @@ OpenCode Skills are customizable workflows that teach OpenCode how to perform sp
 
 - [Government Tenders and Grants](./gov-tenders-and-grants/) - Looks up official US federal contracts and grants, UK and EU tenders, and Legistar city council meetings through Public Records Apify Actors, using the user's own Apify account. 📖 **Comprehensive**
 
+- [Health Vietnam Clinical Lab Interpreter](./health-vietnam-lab-interpreter/) - Zero-auth Remote MCP clinical lab interpretation, SI/US unit conversion, and deterministic scoring across 60 calculators, 52 health quizzes, and localized methodology centers in 8 languages. Inspired by [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com). 📄 **Standard**
+
 ### Business & Marketing
 
 - [Brand Guidelines](./brand-guidelines/) - Applies OpenCode's official brand colors and typography to artifacts for consistent visual identity and professional design standards. 📄 **Standard**
