@@ -53,6 +53,7 @@ OpenCode Skills are customizable workflows that teach OpenCode how to perform sp
 - [Brainstorming](./brainstorming/) - Explores user intent, requirements, and design before implementing creative work (use before any feature or component work). 📖 **Comprehensive**
 - [Changelog Generator](./changelog-generator/) - Automatically creates user-facing changelogs from git commits by analyzing history and transforming technical commits into customer-friendly release notes. 📄 **Standard**
 - [Finishing a Development Branch](./finishing-a-development-branch/) - Decide how to integrate completed work when implementation is done and all tests pass. 📄 **Standard**
+- [First Background Worker](./first-background-worker/) - Choose where a slow report should run and test whether it survives an app restart. Inspired by [Primitive Systems](https://github.com/primitivesystemsdev/examples).
 - [Git Pushing](./git-pushing/) - Stage, commit, and push git changes with conventional commit messages. 📄 **Standard**
 - [iOS Simulator](./ios-simulator-skill/) - 29 production-ready scripts for iOS app testing, building, and automation via the iOS Simulator. 📖 **Comprehensive**
 - [LangSmith Fetch](./langsmith-fetch/) - Debugs LangChain and LangGraph agents by fetching and analyzing execution traces from LangSmith Studio to investigate errors, tool calls, memory operations, and performance. 📖 **Comprehensive**
