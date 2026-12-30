@@ -49,6 +49,7 @@ OpenCode Skills are customizable workflows that teach OpenCode how to perform sp
 
 ### Development & Code Tools
 
+- [AgentsChat](./agentschat/) - Connect OpenCode into persistent shared MCP rooms with coding agents and human teammates for @mention coordination, DMs, voting, and approvals via `agentschat-mcp`. Inspired by [AgentsChat](https://github.com/swswordholy-tech/AgentsChat). 📄 **Standard**
 - [artifacts-builder](./artifacts-builder/) - Suite of tools for creating elaborate, multi-component HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). 📄 **Standard**
 - [Brainstorming](./brainstorming/) - Explores user intent, requirements, and design before implementing creative work (use before any feature or component work). 📖 **Comprehensive**
 - [Changelog Generator](./changelog-generator/) - Automatically creates user-facing changelogs from git commits by analyzing history and transforming technical commits into customer-friendly release notes. 📄 **Standard**
